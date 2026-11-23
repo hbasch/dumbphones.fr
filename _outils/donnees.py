@@ -26,6 +26,7 @@ CROQUIS = {
  "articles/portable-college-pause-numerique": "cadenas",
  "articles/forfait-telephone-touches": "touches",
  "articles/age-premier-telephone-enfant": "clapet",
+ "articles/photos-sans-smartphone": "touches",
  "telephones/nokia-2660-flip": "clapet",
  "telephones/nokia-3210-4g": "touches",
  "telephones/crosscall-core-s5": "touches",
@@ -47,6 +48,6 @@ CROQUIS = {
 THEMES = [
  ("Choisir son téléphone", ["meilleurs-dumbphones-2026","telephone-portable-sans-internet","nokia-3210-ou-2660-flip","telephone-touches-whatsapp","mudita-light-phone-minimal-phone","volte-fin-2g-3g","forfait-telephone-touches"]),
  ("Pour un enfant ou un proche", ["telephone-sans-internet-ado","telephone-senior","cadeaux-noel-decrocher","portable-college-pause-numerique","age-premier-telephone-enfant"]),
- ("Vivre sans smartphone au quotidien", ["banque-sans-smartphone","whatsapp-sans-smartphone","double-authentification-sans-smartphone","billet-train-sans-smartphone","se-reperer-sans-gps","musique-podcasts-sans-smartphone","reveil-sans-telephone","carnet-papier-notes-agenda","transferer-contacts-telephone-touches","deux-telephones-un-numero"]),
+ ("Vivre sans smartphone au quotidien", ["banque-sans-smartphone","whatsapp-sans-smartphone","double-authentification-sans-smartphone","billet-train-sans-smartphone","se-reperer-sans-gps","musique-podcasts-sans-smartphone","reveil-sans-telephone","carnet-papier-notes-agenda","transferer-contacts-telephone-touches","deux-telephones-un-numero","photos-sans-smartphone"]),
  ("Se lancer en douceur", ["30-jours-sans-smartphone","smartphone-concentration-recherche","rendre-iphone-ennuyeux","rendre-android-ennuyeux"]),
 ]

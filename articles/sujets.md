@@ -44,7 +44,7 @@ Ces fichiers (_outils/, img/og/, sitemap.xml, articles/index.html) font partie d
 - [x] Quel forfait mobile pour un téléphone à touches en 2026
 - [x] À quel âge donner un premier téléphone à son enfant : les recommandations françaises
 - [x] Faire des photos sans smartphone : compact, jetable ou téléphone à touches
-- [ ] Payer le stationnement sans appli : horodateur, SMS, carte
+- [x] Payer le stationnement sans appli : horodateur, SMS, carte
 - [ ] Partager sa connexion depuis un téléphone simple pour l'ordinateur
 - [ ] Écrire des SMS vite sur un téléphone à touches : T9 et astuces
 - [ ] Un week-end sans téléphone en famille : comment l'organiser

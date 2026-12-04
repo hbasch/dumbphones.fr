@@ -47,7 +47,7 @@ Ces fichiers (_outils/, img/og/, sitemap.xml, articles/index.html) font partie d
 - [x] Payer le stationnement sans appli : horodateur, SMS, carte
 - [x] Partager sa connexion depuis un téléphone simple pour l'ordinateur
 - [x] Écrire des SMS vite sur un téléphone à touches : T9 et astuces
-- [ ] Un week-end sans téléphone en famille : comment l'organiser
+- [x] Un week-end sans téléphone en famille : comment l'organiser
 
 ## Fiches modèles (une page par téléphone du comparateur, à faire après la file ci-dessus)
 Page /telephones/<modele>/ : avis, ce qui marche (WhatsApp, VoLTE, bandes 4G françaises, autonomie), prix relevé avec la date, pour qui, liens vers le comparateur. Ne mettre que des caractéristiques vérifiées sur la fiche du fabricant.

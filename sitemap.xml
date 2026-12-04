@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://dumbphones.fr/</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/accueil.png</image:loc></image:image></url>
+  <url><loc>https://dumbphones.fr/</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/accueil.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/a-propos/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/a-propos.png</image:loc></image:image></url>
-  <url><loc>https://dumbphones.fr/articles/</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/articles.png</image:loc></image:image></url>
+  <url><loc>https://dumbphones.fr/articles/</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/articles.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/articles/30-jours-sans-smartphone/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/30-jours-sans-smartphone.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/articles/age-premier-telephone-enfant/</loc><lastmod>2026-11-20</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/age-premier-telephone-enfant.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/articles/banque-sans-smartphone/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/banque-sans-smartphone.png</image:loc></image:image></url>
@@ -32,6 +32,7 @@
   <url><loc>https://dumbphones.fr/articles/telephone-touches-whatsapp/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/telephone-touches-whatsapp.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/articles/transferer-contacts-telephone-touches/</loc><lastmod>2026-11-17</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/transferer-contacts-telephone-touches.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/articles/volte-fin-2g-3g/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/volte-fin-2g-3g.png</image:loc></image:image></url>
+  <url><loc>https://dumbphones.fr/articles/week-end-sans-telephone-famille/</loc><lastmod>2026-12-04</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/week-end-sans-telephone-famille.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/articles/whatsapp-sans-smartphone/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/whatsapp-sans-smartphone.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/comparateur/</loc><lastmod>2026-11-17</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/comparateur.png</image:loc></image:image></url>
   <url><loc>https://dumbphones.fr/guide/</loc><lastmod>2026-11-13</lastmod><image:image><image:loc>https://dumbphones.fr/img/og/guide.png</image:loc></image:image></url>

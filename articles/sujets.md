@@ -49,6 +49,13 @@ Ces fichiers (_outils/, img/og/, sitemap.xml, articles/index.html) font partie d
 - [x] Écrire des SMS vite sur un téléphone à touches : T9 et astuces
 - [x] Un week-end sans téléphone en famille : comment l'organiser
 
+## Nouveaux sujets (ajoutés le 8 décembre 2026)
+- [x] Montre connectée ou premier téléphone pour son enfant (Xplora, Garmin Bounce 2, téléphone à touches)
+- [ ] Que faire de son ancien smartphone : revendre, donner ou recycler
+- [ ] Supprimer ou mettre en pause ses comptes Instagram, TikTok, Snapchat et Facebook
+- [ ] Rembourser un ami sans appli de paiement sur smartphone (Wero, Lydia, virement)
+- [ ] Appeler un taxi ou un VTC sans application
+
 ## Fiches modèles (une page par téléphone du comparateur, à faire après la file ci-dessus)
 Page /telephones/<modele>/ : avis, ce qui marche (WhatsApp, VoLTE, bandes 4G françaises, autonomie), prix relevé avec la date, pour qui, liens vers le comparateur. Ne mettre que des caractéristiques vérifiées sur la fiche du fabricant.
 - [x] Nokia 2660 Flip

@@ -51,7 +51,7 @@ Ces fichiers (_outils/, img/og/, sitemap.xml, articles/index.html) font partie d
 
 ## Nouveaux sujets (ajoutés le 8 décembre 2026)
 - [x] Montre connectée ou premier téléphone pour son enfant (Xplora, Garmin Bounce 2, téléphone à touches)
-- [ ] Que faire de son ancien smartphone : revendre, donner ou recycler
+- [x] Que faire de son ancien smartphone : revendre, donner ou recycler
 - [ ] Supprimer ou mettre en pause ses comptes Instagram, TikTok, Snapchat et Facebook
 - [ ] Rembourser un ami sans appli de paiement sur smartphone (Wero, Lydia, virement)
 - [ ] Appeler un taxi ou un VTC sans application
